@@ -1,0 +1,9 @@
+// If you download MySQL manually, update these paths in settings.json:
+"C_Cpp_Runner.includePaths": [
+    "C:/mysql-connector/include",
+    "C:/Program Files/MySQL/MySQL Server 8.0/include"
+],
+"C_Cpp_Runner.linkerArgs": [
+    "-lmysqlclient",
+    "-LC:/mysql-connector/lib"
+],
